@@ -1,0 +1,3 @@
+Clicked Confirm/Confirmed element: CONFIRMED
+Confirmation alert displayed: Cancel order #40? This can't be undone.
+Alert dismissed -> Order cancel alert is ok... (safe verification).

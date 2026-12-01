@@ -1,0 +1,4 @@
+Actual title same as expected.
+x position is: 456 y position is: 490
+colour is: oklch(0.278 0.033 256.848)
+height is: 48 width is: 368

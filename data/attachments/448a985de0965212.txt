@@ -1,0 +1,6 @@
+Shop All page URL: https://dambulu-city-clothing-shop.vercel.app/shop
+this link is going to: https://dambulu-city-clothing-shop.vercel.app/forgot-password
+The link is broken
+Back to Home URL: https://dambulu-city-clothing-shop.vercel.app/home
+Count of full page links: 114
+Count of footer links: 30

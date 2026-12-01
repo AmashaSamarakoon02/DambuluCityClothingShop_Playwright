@@ -1,0 +1,8 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","2508","textBoxTests","chromium","2026-12-01","passed","2026-12-01","ShopTextBoxTest","ShopTextBoxTest.spec.ts","",""
+"","9020","shopDropDownTest","chromium","2026-12-01","passed","2026-12-01","ShopDropDownTest","ShopDropDownTest.spec.ts","",""
+"","5245","linkTests","chromium","2026-12-01","passed","2026-12-01","ShopLinkTest","ShopLinkTest.spec.ts","",""
+"","8608","checkboxTests","chromium","2026-12-01","passed","2026-12-01","ShopRadio_CheckBoxTest","ShopRadio_CheckBoxTest.spec.ts","",""
+"","2488","buttonTests","chromium","2026-12-01","passed","2026-12-01","ShopButtonTest","ShopButtonTest.spec.ts","",""
+"","3654","shopSearchTest","chromium","2026-12-01","passed","2026-12-01","ShopDropDownTest","ShopDropDownTest.spec.ts","",""
+"","10222","alertTests","chromium","2026-12-01","passed","2026-12-01","AlertTest","AlertTest.spec.ts","",""

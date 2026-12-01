@@ -1,0 +1,6 @@
+Number of checkboxes: 3
+Checkbox: In stock only selected value is: true
+Checkbox: New arrivals selected value is: true
+Checkbox: On sale selected value is: true
+URL after filters: https://dambulu-city-clothing-shop.vercel.app/shop?inStock=true&new=true&sale=true
+After clear, In stock only selected: false

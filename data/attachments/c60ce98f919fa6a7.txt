@@ -1,0 +1,3 @@
+Is email textbox enabled: true
+Last name value is: Samarakoon
+After TAB focus is on: password

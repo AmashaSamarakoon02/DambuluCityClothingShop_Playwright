@@ -1,0 +1,17 @@
+Number of elements in dropDown: 4
+Any price
+Under LKR 3,000
+Under LKR 5,000
+Under LKR 10,000
+Number of categories: 8
+All categories
+Men's Wear
+Women's Wear
+Kids' Wear
+Shoes
+Accessories
+Sportswear
+Bags
+Selected category: All categories
+Sort selected: Price: Low to High
+URL after sort: https://dambulu-city-clothing-shop.vercel.app/shop?sort=price_asc

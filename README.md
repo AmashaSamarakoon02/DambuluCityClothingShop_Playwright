@@ -1,10 +1,3 @@
-
-
-
-
-https://github.com/user-attachments/assets/21185419-975b-462e-b2ec-6d9ecace77dd
-
-
 <div align="center">
 
 # Dambulu City Clothing Shop – Playwright E2E Automation Framework
@@ -17,6 +10,16 @@ End-to-end UI test automation suite for **Dambulu City Clothing Shop**, converte
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 
 📊 **[View the live Allure test report](https://amashasamarakoon02.github.io/DambuluCityClothingShop_Playwright/)** · 🌐 **[Live Shop App](https://dambulu-city-clothing-shop.vercel.app/)** · ⚙️ **[CI Runs](https://github.com/AmashaSamarakoon02/DambuluCityClothingShop_Playwright/actions)**
+
+</div>
+
+---
+
+## Test Execution Demo
+
+<div align="center">
+
+[https://github.com/user-attachments/assets/21185419-975b-462e-b2ec-6d9ecace77dd](https://github.com/user-attachments/assets/21185419-975b-462e-b2ec-6d9ecace77dd)
 
 </div>
 
